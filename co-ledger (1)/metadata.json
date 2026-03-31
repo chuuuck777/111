@@ -1,0 +1,5 @@
+{
+  "name": "Co-Ledger",
+  "description": "A shared expense tracking app for friends and roommates, powered by Supabase.",
+  "requestFramePermissions": []
+}
